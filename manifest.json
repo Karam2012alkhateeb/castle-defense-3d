@@ -1,0 +1,19 @@
+{
+  "name": "حامي القلعة 3D",
+  "short_name": "حامي القلعة",
+  "description": "3D Castle Defense game with 10 unique regions, wave progression, heroes, wizards, and tower upgrades.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070913",
+  "theme_color": "#070913",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
